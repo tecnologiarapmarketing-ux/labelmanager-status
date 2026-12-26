@@ -1,0 +1,24 @@
+# Uma vez por dia grava o tempo de resposta (alimenta os gráficos).
+name: Response Time CI
+on:
+  schedule:
+    - cron: "0 23 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: upptime
+  cancel-in-progress: false
+jobs:
+  record:
+    name: Gravar o tempo de resposta
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - uses: upptime/uptime-monitor@74f0683383384927e064d76a5f21f340d6af36fc # v1.46.5
+        with:
+          command: "response-time"
+        env:
+          GH_PAT: ${{ github.token }}

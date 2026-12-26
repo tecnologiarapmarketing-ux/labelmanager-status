@@ -1,0 +1,26 @@
+# Uma vez por dia redesenha os gráficos.
+name: Graphs CI
+on:
+  schedule:
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: upptime
+  cancel-in-progress: false
+jobs:
+  graphs:
+    name: Desenhar os gráficos
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "20"
+      - uses: upptime/uptime-monitor@74f0683383384927e064d76a5f21f340d6af36fc # v1.46.5
+        with:
+          command: "graphs"
+        env:
+          GH_PAT: ${{ github.token }}

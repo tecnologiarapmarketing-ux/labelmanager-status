@@ -1,0 +1,141 @@
+# Situação do site labelmanager.com.br, conferida pelo Upptime (MIT).
+owner: tecnologiarapmarketing-ux
+repo: labelmanager-status
+user-agent: tecnologiarapmarketing-ux
+
+# Quem é designado no aviso de queda (é o que faz o GitHub mandar o e-mail).
+assignees:
+  - tecnologiarapmarketing-ux
+
+# Só páginas públicas, que só leem. Nunca página de dentro da conta nem formulário.
+# O "User-Agent" é o nome com que a conferência se apresenta: o site conta como robô, não como gente.
+# Sem o texto "Label Manager" a página conta como fora (pega tela de erro da hospedagem que responde "ok").
+sites:
+  - name: Página inicial
+    slug: inicio
+    url: https://labelmanager.com.br/
+    headers:
+      - "User-Agent: labelmanager-monitor (upptime.js.org)"
+    connectTimeout: 15
+    requestTimeout: 30
+    __dangerous__body_down_if_text_missing: "Label Manager"
+  - name: Entrar
+    slug: entrar
+    url: https://labelmanager.com.br/login
+    headers:
+      - "User-Agent: labelmanager-monitor (upptime.js.org)"
+    connectTimeout: 15
+    requestTimeout: 30
+    __dangerous__body_down_if_text_missing: "Label Manager"
+  - name: Criar conta
+    slug: criar-conta
+    url: https://labelmanager.com.br/register
+    headers:
+      - "User-Agent: labelmanager-monitor (upptime.js.org)"
+    connectTimeout: 15
+    requestTimeout: 30
+    __dangerous__body_down_if_text_missing: "Label Manager"
+  - name: Preços
+    slug: precos
+    url: https://labelmanager.com.br/pricing
+    headers:
+      - "User-Agent: labelmanager-monitor (upptime.js.org)"
+    connectTimeout: 15
+    requestTimeout: 30
+    __dangerous__body_down_if_text_missing: "Label Manager"
+  - name: Guias
+    slug: guias
+    url: https://labelmanager.com.br/guias
+    headers:
+      - "User-Agent: labelmanager-monitor (upptime.js.org)"
+    connectTimeout: 15
+    requestTimeout: 30
+    __dangerous__body_down_if_text_missing: "Label Manager"
+
+# Queda curta continua no histórico (o padrão do Upptime apaga o registro).
+skipDeleteIssues: true
+skipDescriptionUpdate: true
+skipTopicsUpdate: true
+skipHomepageUpdate: true
+
+status-website:
+  name: Label Manager
+  baseUrl: /labelmanager-status
+  theme: light
+  introTitle: "Situação do **labelmanager.com.br**"
+  introMessage: "O site é conferido automaticamente. Aqui aparece só se cada página está no ar e quanto tempo leva para responder."
+  navbar:
+    - title: Situação
+      href: /labelmanager-status
+    - title: Ir para o site
+      href: https://labelmanager.com.br
+
+i18n:
+  url: Página
+  status: Situação
+  history: Histórico
+  responseTime: Tempo de resposta
+  responseTimeDay: Resposta em 24 horas
+  responseTimeWeek: Resposta em 7 dias
+  responseTimeMonth: Resposta em 30 dias
+  responseTimeYear: Resposta em 1 ano
+  responseTimeGraphAlt: Gráfico do tempo de resposta
+  uptime: Tempo no ar
+  uptimeDay: No ar em 24 horas
+  uptimeWeek: No ar em 7 dias
+  uptimeMonth: No ar em 30 dias
+  uptimeYear: No ar em 1 ano
+  liveStatus: Situação agora
+  allSystemsOperational: Tudo no ar
+  degradedPerformance: Site lento
+  completeOutage: Site fora do ar
+  partialOutage: Parte do site fora do ar
+  up: "🟩 No ar"
+  down: "🟥 Fora do ar"
+  degraded: "🟨 Lento"
+  ms: ms
+  loading: Carregando
+  activeIncidents: Quedas em andamento
+  pastIncidents: Quedas anteriores
+  pastIncidentsResolved: Resolvido em $MINUTES minutos, com $POSTS avisos
+  activeIncidentSummary: Aberto em $DATE, com $POSTS avisos
+  incidentReport: "Queda #$NUMBER →"
+  incidentTitle: Detalhes da queda $NUMBER
+  incidentDetails: Detalhes da queda
+  incidentFixed: Resolvido
+  incidentOngoing: Em andamento
+  incidentOpenedAt: Começou em
+  incidentClosedAt: Terminou em
+  incidentViewOnGitHub: Ver no GitHub
+  incidentCommentSummary: Escrito em $DATE por $AUTHOR
+  incidentBack: ← Voltar para todas as quedas
+  overallUptime: "No ar no total: $UPTIME"
+  overallUptimeTitle: No ar no total
+  averageResponseTime: "Resposta média: $TIMEms"
+  averageResponseTimeTitle: Resposta média
+  sevelDayResponseTime: Resposta em 7 dias
+  responseTimeMs: Tempo de resposta (ms)
+  navGitHub: GitHub
+  footer: Feito com [Upptime](https://upptime.js.org)
+  rateLimitExceededTitle: Muitas visitas em pouco tempo
+  rateLimitExceededIntro: O GitHub limita quantas vezes esta página pode ser aberta por hora. Tente de novo mais tarde.
+  errorTitle: Algo deu errado
+  errorIntro: Não deu pra buscar a situação agora.
+  errorText: Tente de novo daqui a pouco.
+  errorHome: Voltar para o início
+  scheduledMaintenance: Manutenção marcada
+  pastScheduledMaintenance: Manutenções anteriores
+  scheduledMaintenanceSummaryStarted: Começou em $DATE, por $DURATION minutos
+  scheduledMaintenanceSummaryStarts: Começa em $DATE, por $DURATION minutos
+  startedAt: Começou em
+  startsAt: Começa em
+  duration: Duração
+  durationMin: $DURATION minutos
+  incidentCompleted: Concluído
+  incidentScheduled: Marcado
+  duration24H: 24h
+  duration7D: 7d
+  duration30D: 30d
+  duration1Y: 1 ano
+  durationAll: tudo
+  locale: pt-BR

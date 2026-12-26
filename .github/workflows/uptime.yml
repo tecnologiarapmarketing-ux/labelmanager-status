@@ -1,0 +1,26 @@
+# Confere as páginas e, se alguma cair, abre um aviso (issue) e avisa quando voltar.
+# Feito a partir do modelo do Upptime v1.46.5, sem chave de acesso: usa o acesso
+# que o próprio GitHub dá a cada execução, só neste repositório.
+name: Uptime CI
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: upptime
+  cancel-in-progress: false
+jobs:
+  check:
+    name: Conferir o site
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - uses: upptime/uptime-monitor@74f0683383384927e064d76a5f21f340d6af36fc # v1.46.5
+        with:
+          command: "update"
+        env:
+          GH_PAT: ${{ github.token }}
