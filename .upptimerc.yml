@@ -58,17 +58,12 @@ skipDescriptionUpdate: true
 skipTopicsUpdate: true
 skipHomepageUpdate: true
 
+# Sem página web: a situação aparece só no README. A página pronta do Upptime mostra mais do que
+# "no ar / fora do ar" (e, com muitas visitas, pede a chave do GitHub de quem olha).
+skipGeneratingWebsite: true
+# Para os links da tabela do README não caírem em página inexistente.
 status-website:
-  name: Label Manager
-  baseUrl: /labelmanager-status
-  theme: light
-  introTitle: "Situação do **labelmanager.com.br**"
-  introMessage: "O site é conferido automaticamente. Aqui aparece só se cada página está no ar e quanto tempo leva para responder."
-  navbar:
-    - title: Situação
-      href: /labelmanager-status
-    - title: Ir para o site
-      href: https://labelmanager.com.br
+  cname: github.com/tecnologiarapmarketing-ux/labelmanager-status?ver=
 
 i18n:
   url: Página
@@ -94,48 +89,3 @@ i18n:
   down: "🟥 Fora do ar"
   degraded: "🟨 Lento"
   ms: ms
-  loading: Carregando
-  activeIncidents: Quedas em andamento
-  pastIncidents: Quedas anteriores
-  pastIncidentsResolved: Resolvido em $MINUTES minutos, com $POSTS avisos
-  activeIncidentSummary: Aberto em $DATE, com $POSTS avisos
-  incidentReport: "Queda #$NUMBER →"
-  incidentTitle: Detalhes da queda $NUMBER
-  incidentDetails: Detalhes da queda
-  incidentFixed: Resolvido
-  incidentOngoing: Em andamento
-  incidentOpenedAt: Começou em
-  incidentClosedAt: Terminou em
-  incidentViewOnGitHub: Ver no GitHub
-  incidentCommentSummary: Escrito em $DATE por $AUTHOR
-  incidentBack: ← Voltar para todas as quedas
-  overallUptime: "No ar no total: $UPTIME"
-  overallUptimeTitle: No ar no total
-  averageResponseTime: "Resposta média: $TIMEms"
-  averageResponseTimeTitle: Resposta média
-  sevelDayResponseTime: Resposta em 7 dias
-  responseTimeMs: Tempo de resposta (ms)
-  navGitHub: GitHub
-  footer: Feito com [Upptime](https://upptime.js.org)
-  rateLimitExceededTitle: Muitas visitas em pouco tempo
-  rateLimitExceededIntro: O GitHub limita quantas vezes esta página pode ser aberta por hora. Tente de novo mais tarde.
-  errorTitle: Algo deu errado
-  errorIntro: Não deu pra buscar a situação agora.
-  errorText: Tente de novo daqui a pouco.
-  errorHome: Voltar para o início
-  scheduledMaintenance: Manutenção marcada
-  pastScheduledMaintenance: Manutenções anteriores
-  scheduledMaintenanceSummaryStarted: Começou em $DATE, por $DURATION minutos
-  scheduledMaintenanceSummaryStarts: Começa em $DATE, por $DURATION minutos
-  startedAt: Começou em
-  startsAt: Começa em
-  duration: Duração
-  durationMin: $DURATION minutos
-  incidentCompleted: Concluído
-  incidentScheduled: Marcado
-  duration24H: 24h
-  duration7D: 7d
-  duration30D: 30d
-  duration1Y: 1 ano
-  durationAll: tudo
-  locale: pt-BR

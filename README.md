@@ -1,4 +1,4 @@
-# [Situação do site](https://tecnologiarapmarketing-ux.github.io/labelmanager-status): <!--live status--> **Tudo no ar**
+# Situação do site: <!--live status--> **ainda sem conferência**
 
 Este repositório guarda só a situação do site [labelmanager.com.br](https://labelmanager.com.br): se cada página está no ar e quanto tempo leva para responder.
 

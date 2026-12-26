@@ -1,4 +1,4 @@
-# Roda quando a configuração muda: confere, atualiza a tabela, os gráficos e a página.
+# Roda quando a configuração muda: confere, atualiza a tabela e os gráficos.
 name: Setup CI
 on:
   push:
@@ -36,15 +36,3 @@ jobs:
           command: "graphs"
         env:
           GH_PAT: ${{ github.token }}
-      - uses: upptime/uptime-monitor@74f0683383384927e064d76a5f21f340d6af36fc # v1.46.5
-        with:
-          command: "site"
-        env:
-          GH_PAT: ${{ github.token }}
-      - uses: peaceiris/actions-gh-pages@84c30a85c19949d7eee79c4ff27748b70285e453 # v4
-        with:
-          github_token: ${{ github.token }}
-          publish_dir: "site/status-page/__sapper__/export/"
-          force_orphan: "false"
-          user_name: "Upptime Bot"
-          user_email: "73812536+upptime-bot@users.noreply.github.com"
